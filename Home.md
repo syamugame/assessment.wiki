@@ -10,4 +10,10 @@ chrome　でしか動作しません。
 
 **
 
+
+```
+function square(){
+}
+```
+
 ![https://i.ytimg.com/vi/YmUT3gomaxc/maxresdefault.jpg](https://i.ytimg.com/vi/YmUT3gomaxc/maxresdefault.jpg)
